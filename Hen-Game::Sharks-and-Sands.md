@@ -16,7 +16,9 @@ There is a deck pile (the sand). A discard pile. A shark's yummy pile.
 
 Play can work in one of two ways.
 
-Cooperative: Everyone puts all 5 of their cards down. They agree which sharks eat which swimmers and they have a shared saved pile. This is a useful mode to teach introductory players how to play without the oddness of using open hands.
+Cooperative: Everyone puts all 5 of their cards down. They agree which sharks eat which swimmers and they have a shared saved pile. This is a useful mode to teach introductory players how to play without the oddness of using open hands. Eaten swimmers go into the shark's yummy pile.
 
 Classic: Each player has a saved pile. The first player deals 5 cards from the top of the pack. Any sharks in that 5 are considered the attacking hand. Each player lays down their 5 cards. The sharks from the previous attacking hand attack their 5 cards. Any sharks in the player's hand are put to the side to form the next attack pile. The player then determines which sacrifice cards were used, which swimmers eaten and which swimmers saved. The eaten swimmers are put into the shark's yummy pile, saved swimmers in the player's saved pile and the other cards go into the discard pile. The player draws 5 more cards from the deck, shuffling the discard pile if the deck is gone. 
+
+In both cases the game is over when there are no more swimmers (?bug: how do you know there are no more swimmers?). In the classic mode the players can still compete against the sharks as a whole to see if they team-won, as well as seeing who the individual winner was. 
 
