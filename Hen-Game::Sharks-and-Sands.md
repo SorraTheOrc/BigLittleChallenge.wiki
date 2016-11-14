@@ -12,7 +12,7 @@ Play:
 
 All the cards are in one deck. Each player gets 5 cards. 
 
-There is a deck pile. A discard pile. A shark's yummy pile.
+There is a deck pile (the sand). A discard pile. A shark's yummy pile.
 
 Play can work in one of two ways.
 
